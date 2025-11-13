@@ -1,0 +1,7 @@
+| Name | Value |
+| --- | --- |
+| BOX_CLIENT_ID | [Client ID](https://github.com/ebidragon/box-upload?tab=readme-ov-file#env) ([Box Developer Console](https://app.box.com/developers/console) > Configuration)) |
+| BOX_CLIENT_SECRET | [Client Secret](https://github.com/ebidragon/box-upload?tab=readme-ov-file#env) ([Box Developer Console](https://app.box.com/developers/console) > Configuration) |
+| BOX_USER_ID | [user_id](https://github.com/ebidragon/box-upload?tab=readme-ov-file#token-user_idjson) ([Box Developer Console](https://app.box.com/developers/console) > General Settings) |
+| BOX_TOKEN_INFO_JSON | [TokenInfo](https://github.com/ebidragon/box-upload?tab=readme-ov-file#token-user_idjson) ([get-box-token](https://github.com/ebidragon/get-box-token))<pre>{<br>  "accessToken": "ACCESS_TOKEN",<br>  "refreshToken": "REFRESH_TOKEN",<br>  "accessTokenTTLMS": 3600000,<br>  "acquiredAtMS": 1714489200000<br>}</pre> |
+| RADIKO_DIR_ENV_JSON | [.env](https://github.com/ebidragon/radiko-backup?tab=readme-ov-file#env)<pre>{<br>  "ht": {<br>    "USER_ID": "USER_ID",<br>    "FOLDER_ID": "FOLDER_ID",<br>    "MAIL_API_KEY": "MAIL_API_KEY",<br>    "MAIL_TO": "MAIL_TO",<br>    "MAIL_FROM": "MAIL_FROM"<br>  },<br>  "pandora_813": {<br>    "USER_ID": "USER_ID",<br>    "FOLDER_ID": "FOLDER_ID",<br>    "MAIL_API_KEY": "MAIL_API_KEY",<br>    "MAIL_TO": "MAIL_TO",<br>    "MAIL_FROM": "MAIL_FROM"<br>  }<br>}</pre> |
