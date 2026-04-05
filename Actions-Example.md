@@ -1,0 +1,3 @@
+| [Summary](https://github.com/ebidragon/radiko-backup/actions/runs/24002330554) | [deploy (Deploy Base Environment)](https://github.com/ebidragon/radiko-backup/actions/runs/24002330554/job/70000290375) | [setup_matrix_configs (Configure Target)](https://github.com/ebidragon/radiko-backup/actions/runs/24002330554/job/70000301365) |
+| ---- | ---- | ---- |
+| <img width="300" alt="image" src="https://github.com/user-attachments/assets/c3ff6fbb-eb9c-414b-81b0-ac9e8acb3230" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/03eeef6f-9007-4a34-8efb-1253058a0b7f" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/1a7d569b-766a-4afc-a74b-268b106e6227" /> |
